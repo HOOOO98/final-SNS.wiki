@@ -1,5 +1,5 @@
 # 복습 방법
-1. main branch를 clone 한다.
+1. 빈 폴더 혹은 바타화면에 main branch를 clone 한다.
 2. main branch에서 자신의 영어이름으로 branch를 생성한다.  
 `git switch -c hongildong`
 3. 자신을 설명할 `intro_hongildong.txt`파일을 생성한다.
